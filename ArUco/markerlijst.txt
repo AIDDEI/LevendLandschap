@@ -1,0 +1,24 @@
+0.Boom
+1.Bloemenperk
+2.Struik
+3.Vijver
+4.Bankje
+5.Picknicktafel
+6.Prullenbak
+7.Speeltuin
+8.Openbaar Toilet
+9.Lantaarnpaal
+10.Fontein
+11.Standbeeld
+12.Uitkijktoren
+13.Fietsenrek
+14.Waterpomp
+15.Zandgebied
+16.Voetbalveld
+17.Basketbalveld
+18.Restaurant
+19.Vogelhuisje
+20.Insectenhotel
+21.Liggende Boomstam
+22.Moddergebied
+23.Hangplek
