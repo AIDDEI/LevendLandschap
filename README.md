@@ -56,5 +56,5 @@ Bevat alle benodigde ArUco-markers voor gebruik met het prototype:
 ---
 
 ## Video's
-- 🎥 [Demonstratievideo — Levend Landschap](https://www.youtube.com/watch?v=fb3deget3DI&t=236s)
-- 🎥 [Opstarten & Kalibratie](https://www.youtube.com/watch?v=w9Zq11m_PGE&t=9s)
+- 🎥 [Demonstratievideo — Levend Landschap](https://www.youtube.com/watch?v=fb3deget3DI)
+- 🎥 [Opstarten & Kalibratie](https://www.youtube.com/watch?v=w9Zq11m_PGE)
